@@ -1,0 +1,8 @@
+class FQTermToolButton (ui/fqterm_tool_button.h ui/fqterm_tool_button.cpp)
+  QToolButton的派生类，定义了快捷键按钮，其中用一个整形变量id作为标识符
+
+FQTermFrame::updateKeyToolBar()
+  读取配置(位于[key]段)，生成快捷健按钮
+
+FQTermFrame::KeyClicked(int id)
+  slot函数，从配置中读出id所对应的动作序列str,str[0]指定动作类型(0:按键,1:脚本,2:程序)
