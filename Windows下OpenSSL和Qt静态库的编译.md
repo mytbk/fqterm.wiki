@@ -1,12 +1,14 @@
-OpenSSL:
+**OpenSSL:**    
 在MSYS2 SHELL中执行
-./Configure mingw --prefix=/c/openssl-1.0.1l
-make
-make test
-make install
+
+> ./Configure mingw --prefix=/c/openssl-1.0.1l    
+> make    
+> make test    
+> make install    
+
 其后还要生成libeay32.a和ssleay32.a等文件
 
-Qt:
+**Qt:**    
 -release 
 -opensource 
 -static 
