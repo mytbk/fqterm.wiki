@@ -6,7 +6,9 @@
 > make test    
 > make install_sw    
 
-其后还要生成libeay32.a和ssleay32.a等文件
+其后还要生成libeay32.a和ssleay32.a等文件。
+
+CMake中自带openssl的dll,会被cmake(1)识别，但最终链接时会链接正确的静态库。
 
 **Qt:**    
 -release 
