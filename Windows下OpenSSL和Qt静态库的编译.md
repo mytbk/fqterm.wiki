@@ -1,5 +1,5 @@
 **OpenSSL:**    
-在MSYS2 SHELL中执行
+安装make,diffutils.在MSYS2 SHELL中执行
 
 > ./Configure mingw --prefix=/c/openssl-1.0.1l    
 > make    
